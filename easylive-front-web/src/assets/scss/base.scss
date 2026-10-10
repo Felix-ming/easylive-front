@@ -1,0 +1,67 @@
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--bg-secondary);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--border);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--text-light);
+}
+
+::-webkit-scrollbar-corner {
+    background: var(--border);
+}
+
+:root {
+    --text: var(--text-primary);
+    --text2: var(--text-secondary);
+    --text3: var(--text-light);
+    --blue: var(--primary);
+    --blue2: var(--primary-hover);
+    --blue3: var(--primary-light);
+    --bodyPadding: 150px;
+}
+
+/* @media (min-width: 1560px) and (max-width: 2059.9px) {
+    :root {
+        --layout-padding: 140px;
+    }
+}
+ */
+
+body {
+    margin: 0px;
+    padding: 0px;
+    font-size: var(--font-size-base);
+}
+
+* {
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.disable {
+    color: #c1c1c1 !important;
+    pointer-events: none;
+    opacity: 0.8;
+}
+
+.a-link {
+    text-decoration: none;
+    color: var(--primary);
+    text-decoration: none;
+}
+
+//去除下拉菜单 黑边
+.el-tooltip__trigger:focus-visible {
+    outline: unset;
+}
